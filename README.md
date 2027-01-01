@@ -19,13 +19,9 @@
 
 # Empire at War: Browser Edition
 
-*Star Wars: Empire at War* came out in 2006, and *Forces of Corruption* followed it. Nearly twenty years on, people
-still play them, and the modding community keeps them alive with huge total-conversion mods. The original engine has
-not kept up. It is 32-bit and single-threaded, and it was built for the hardware of its day. Large mod battles can
-bring a modern PC to its knees.
+*Star Wars: Empire at War* came out in 2006, and *Forces of Corruption* followed it. Twenty years on, people still play them, and the modding community keeps them alive with huge total-conversion mods. The original engine has not kept up. It is 32-bit and single-threaded, and it was built for the hardware of its day. Large mod battles can bring a modern PC to its knees.
 
-This project brings the game back on a new engine that runs in your browser. It reads your own copy of the game, so
-you get the same units, maps, models, sounds, scripts and AI, and it is built to keep big battles running smoothly.
+This project brings the game to the modern age a new engine that can run in your browser. It reads your own copy of the game, so you get the same units, maps, models, sounds, scripts and AI, and it is built to keep big battles running smoothly.
 
 ## Where to play
 
