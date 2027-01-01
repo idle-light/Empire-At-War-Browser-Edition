@@ -19,19 +19,16 @@
 
 # Empire at War: Browser Edition
 
-*Star Wars: Empire at War* came out in 2006, and *Forces of Corruption* followed it. Nearly twenty years on, people
-still play them, and the modding community keeps them alive with huge total-conversion mods. The original engine has
-not kept up. It is 32-bit and single-threaded, and it was built for the hardware of its day. Large mod battles can
-bring a modern PC to its knees.
+*Star Wars: Empire at War* came out in 2006, and *Forces of Corruption* followed it. Twenty years on, people still play them, and the modding community keeps them alive with huge total-conversion mods. The original engine has not kept up. It is single-threaded and it was built for the hardware of its day. Large mod battles in the original engine can bring a modern PC to its knees.
 
-This project brings the game back on a new engine that runs in your browser. It reads your own copy of the game, so
-you get the same units, maps, models, sounds, scripts and AI, and it is built to keep big battles running smoothly.
+This project unlocks new potential for Empire at War, with a new engine that can run on a web browser. It reads your own copy of the game, so you get the same units, maps, models, sounds, scripts and AI, and it is built to keep big battles running smoothly. It works with any mod, and unlocks potential to make new mods which were impossible on the old engine.
 
 ## Where to play
 
 - **In the browser:** go to [playeaw.com](https://playeaw.com). Use Chrome, Edge, Brave or Firefox on a computer.
 - **As a Windows app:** [download the installer](https://github.com/Glenn332/Empire-At-War-Browser-Edition/releases/latest/download/EmpireAtWarBrowserEdition-setup.exe).
   The app finds your Steam install and your Workshop mods by itself, and it updates itself.
+- **On Mobile:** Follow the steps shown on: [playeaw.com](https://playeaw.com)
 
 You need your own copy of *Star Wars: Empire at War - Gold Pack* (the base game and *Forces of Corruption*), for
 example from Steam. Nothing of the game is hosted or shipped here. On first start, you point the game at your
