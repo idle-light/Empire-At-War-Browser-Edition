@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://playeaw.com/icons/share.jpg" alt="Star Wars: Empire at War - Browser Edition" width="800">
+  <img src="https://github.com/user-attachments/assets/9e0e29e1-dec9-4c54-8774-d2590a014bd2" alt="EaW Browser Edition banner" width="4724" height="3456">
 </p>
 
 <p align="center">
