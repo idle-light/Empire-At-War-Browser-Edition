@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/94edb293-cf2b-4182-aa71-67fbb32f3f98" alt="EaW Browser Edition banner" width="4724" height="3456">
+  <img src="https://github.com/user-attachments/assets/b44e29b6-d1bc-4463-9614-ceecd67b998d" alt="EaW Browser Edition banner" width="4724" height="3456">
 </p>
 
 <p align="center">
